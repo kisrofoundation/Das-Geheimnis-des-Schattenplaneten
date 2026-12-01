@@ -1,1 +1,28 @@
 
+cff-version: 1.2.0
+message: "If you use this research, please cite it as follows."
+title: "Das Geheimnis des Schattenplaneten"
+type: article
+authors:
+  - family-names: "Lalgi"
+    given-names: "Dineshkumar"
+    affiliation: "Kisro Foundation"
+doi: "10.5281/zenodo.24593435"
+url: "https://doi.org/10.5281/zenodo.24593435"
+keywords:
+  - Rahu
+  - Ketu
+  - Schattenplaneten
+  - Astronomie
+  - Astrophysik
+  - Kosmologie
+  - Dilaso Spiral Wave Force
+  - DSWF
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Lalgi"
+      given-names: "Dineshkumar"
+  title: "Das Geheimnis des Schattenplaneten"
+  doi: "10.5281/zenodo.24593435"
+

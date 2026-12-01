@@ -4,7 +4,7 @@
 
 ## Research Paper – German Edition
 
-[📄 Read / Download German Research Paper]([Rahu%20ketu%20German%20%282%29.pdf](https://drive.google.com/file/d/1ObMuvVfRHBokilF9TTqPouxLJRt4Zbez/view?usp=drivesdk))
+[Das Geheimnis des Schattenplaneten – PDF öffnen](Rahu%20ketu%20German%20%282%29.pdf)
 Rahu und Ketu nehmen in der altindischen Astronomie, Astrologie und kosmologischen Philosophie eine bedeutende Stellung ein. Seit vielen Jahrhunderten werden sie im Zusammenhang mit Finsternissen, Planetenbewegungen, Zeitzyklen und den Wechselwirkungen zwischen Himmelserscheinungen und dem menschlichen Leben betrachtet.
 
 In der traditionellen indischen Wissensordnung sind Rahu und Ketu weithin als Chhaya Grahas (Schatten Planeten) bekannt. Im Gegensatz zu den sichtbaren Planeten besitzen sie keinen physischen Körper, der unmittelbar am Himmel beobachtet werden könnte. Dennoch kommt ihrer Position bei der Berechnung von Sonnen- und Mondfinsternissen eine wesentliche Bedeutung zu.

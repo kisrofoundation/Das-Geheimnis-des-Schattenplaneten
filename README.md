@@ -4,6 +4,23 @@
 
 ## Research Paper – German Edition
 
+
+---
+
+## Support Independent Research
+
+Support the scientific research and educational activities of Kisro Foundation.
+
+**Research Funding and Support:**
+
+[Support Kisro Foundation](https://kisrofoundation.github.io/research-support-/)
+
+Your voluntary support helps encourage independent scientific research.
+
+**Kisro Foundation**  
+Dineshkumar Lalgi  
+Independent Researcher
+
 [Das Geheimnis des Schattenplaneten – PDF öffnen](Rahu%20ketu%20German%20%282%29.pdf)
 Rahu und Ketu nehmen in der altindischen Astronomie, Astrologie und kosmologischen Philosophie eine bedeutende Stellung ein. Seit vielen Jahrhunderten werden sie im Zusammenhang mit Finsternissen, Planetenbewegungen, Zeitzyklen und den Wechselwirkungen zwischen Himmelserscheinungen und dem menschlichen Leben betrachtet.
 
